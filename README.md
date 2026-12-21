@@ -3,8 +3,8 @@ Esame di Big Data, Data Mining e Data Analytics
 
 
 # Link kaggle dei dataset utilizzati
-https://www.kaggle.com/datasets/loganlauton/nba-injury-stats-1951-2023
-https://www.kaggle.com/datasets/yagizfiratt/nba-players-database
+- https://www.kaggle.com/datasets/loganlauton/nba-injury-stats-1951-2023
+- https://www.kaggle.com/datasets/yagizfiratt/nba-players-database
 
 # Obiettivo
 - Capire come si evolvono gli infortuni dalla stagione 2010-2011 alla stagione 2022-2023, tenendo conto anche del miuntaggio del singolo giocatore.
