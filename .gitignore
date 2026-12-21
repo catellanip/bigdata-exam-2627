@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# File di sistema (Windows e macOS)
+Thumbs.db
+.DS_Store
+
+# File temporanei di JupyterLab
+.virtual_documents/
